@@ -1,0 +1,17 @@
+oak:
+  ros__parameters:
+    camera:
+      i_pipeline_type: 'RGB'   # 明确指定只开启 RGB 管道，彻底关闭深度图
+      i_nn_type: 'none'        # 明确彻底关闭神经网络
+      i_enable_imu: true
+    rgb:
+      i_resolution: '1080P'
+      i_width: 640
+      i_height: 360
+      i_fps: 30.0
+
+      # r_set_man_exposure: true    # 强制接管，彻底关闭自动曝光
+      # r_exposure: 30000            # 曝光时间 (微秒 us)。8000us = 8ms。越低越防抖，但画面越暗
+      # r_iso: 1600                  # 传感器增益 (ISO)。通常在 400-1600 之间。越高画面越亮，但噪点越多
+      # r_set_man_awb: true         # (强烈建议) 顺便关闭自动白平衡，防止画面色温忽冷忽暖
+      # r_awb_temp: 4600            # 固定色温值 (K)

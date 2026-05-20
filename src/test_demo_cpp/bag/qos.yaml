@@ -1,0 +1,8 @@
+/oak/rgb/image_raw:
+  reliability: best_effort
+  history: keep_last
+  depth: 10
+/oak/rgb/image_raw/compressed:
+  reliability: best_effort
+  history: keep_last
+  depth: 10

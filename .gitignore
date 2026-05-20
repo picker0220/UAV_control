@@ -1,0 +1,33 @@
+# ROS2 build artifacts
+build/
+install/
+log/
+*.egg-info/
+__pycache__/
+
+# IDE
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# C++
+*.o
+*.so
+*.a
+*.lib
+
+# Bag files
+*.bag
+*.db3
+
+# Pycache
+*.pyc
