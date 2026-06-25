@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<?xml-model href="http://www.ros.org/schema/1.2.x" ?>
+<package format="3">
+  <name>control_function</name>
+  <version>1.0.0</version>
+  <description>UAV intelligent control package for takeoff, hover, inspection and return-home workflows.</description>
+  <maintainer email="user@example.com">VibeCoding Team</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>mavros_msgs</depend>
+  <depend>quadrotor_msgs</depend>
+  <depend>message_filters</depend>
+  <depend>vision_msgs</depend>
+  <depend>visualization_msgs</depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

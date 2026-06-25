@@ -1,0 +1,1 @@
+Simulation note: use sim_health_check_node when testing PX4 SITL so that takeoff is not blocked by missing real-hardware battery / startup buffers. Use health_check_node for stricter real-system gating.

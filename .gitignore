@@ -31,3 +31,7 @@ Thumbs.db
 
 # Pycache
 *.pyc
+# Claude / Codex local artifacts
+.claude/
+.codex_tmp_patch.py
+
